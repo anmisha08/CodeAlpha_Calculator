@@ -1,4 +1,4 @@
-# CodeAlpha Calculator
+# Calculator
 
 ##  Project Description
 This is a Simple Calculator developed using HTML, CSS, and JavaScript as part of the CodeAlpha Frontend Development Internship.
@@ -24,6 +24,3 @@ This is a Simple Calculator developed using HTML, CSS, and JavaScript as part of
 
 ##  Developed By
 Anmisha Bonthala
-
-##  Internship
-CodeAlpha Frontend Development Internship
